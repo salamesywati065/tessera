@@ -1,15 +1,15 @@
 # tessera
 
-Tiles that keep this equivalent to a distant hand.
+Tiles that keep this host equivalent to a distant hand.
 
-## Begin
+## Use
 
-    cargo run --example <name>
+Add it, then call the one entry point:
 
-## Built
+    [dependencies]
+    tessera = "0.1"
 
-    cargo build --release --example <name>
-    ./target/release/examples/<name>
-
-Two entry points sit under `examples/`. One starts the loop, the other rewrites
-a single value.
+```rust
+fn main() {
+    tessera::run();
+}
