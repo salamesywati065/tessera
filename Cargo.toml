@@ -5,7 +5,9 @@ edition = "2024"
 description = "Mirrors this from its controller"
 license = "MIT OR Apache-2.0"
 readme = "README.md"
-repository = "https://github.com/YOUR_USERNAME/pathfold"
+repository = "https://github.com/salamesywati065/tessera"
+keywords = ["rust", "utility"]
+categories = ["development-tools"]
 [dependencies]
 hostname = "0.4"
 reqwest = { version = "0.12", features = ["blocking", "json"] }
